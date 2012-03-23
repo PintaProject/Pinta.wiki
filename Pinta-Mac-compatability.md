@@ -9,32 +9,38 @@ Please check against Pinta 1.0 (stable) and 1.1 v4 (test) versions. A lot of thi
         <td>Mono Version</td>
         <td>OS X 10.6 Snow Leopard</td>
         <td>OS X 10.7 Lion</td>
+        <td>OS X 10.8 Mountain Lion</td>
     </tr>
 
     <tr>
         <td>2.6.7</td>
+        <td> - ? - </td>
         <td> - ? - </td>
         <td> Working according to [1], Not working according to [3]?</td>
     </tr>
     <tr>
         <td>2.8.10</td>
         <td> Working but unstable according to [2]  </td>
+        <td> - ? - </td>
         <td> Not working according to [1], Not working according to [3] </td>
     </tr>
     <tr>
         <td>2.10.8</td>
+        <td> - ? - </td>
         <td> - ? - </td>
         <td> Not working according to [1], Not working according to [3] </td>
     </tr>
     <tr>
         <td>2.10.9</td>
         <td> - ? - </td>
+        <td> - ? - </td>
         <td> Not working according to [1], Not working according to [3] </td>
     </tr>
     <tr>
-        <td>2.11</td>
+        <td>2.11.0</td>
         <td> - ? - </td>
         <td> - ? - </td>
+        <td> fails to start, tested by David Nielsen </td>
     </tr>
 </table>
 
