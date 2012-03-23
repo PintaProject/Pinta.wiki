@@ -1,6 +1,6 @@
 # Table of Pinta/Mac OS/Mono versions
 
-Please check against Pinta 1.0 (stable) and 1.1 (test) versions. A lot of this has been tested already, and is recorded on the mailing list. This is an attempt to organise the data and will initially be populated with info gleaned from the mailing list.
+Please check against Pinta 1.0 (stable) and 1.1 v4 (test) versions. A lot of this has been tested already, and is recorded on the mailing list. This is an attempt to organise the data and will initially be populated with info gleaned from the mailing list.
 
 ## Pinta 1.1 Test version
 
