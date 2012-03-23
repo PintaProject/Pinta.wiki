@@ -14,7 +14,7 @@ Please check against Pinta 1.0 (stable) and 1.1 v4 (test) versions. A lot of thi
     <tr>
         <td>2.6.7</td>
         <td> - ? - </td>
-        <td> Working according to [1], Not working according to [3]</td>
+        <td> Working according to [1], Not working according to [3]?</td>
     </tr>
     <tr>
         <td>2.8.10</td>
