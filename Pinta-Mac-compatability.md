@@ -17,9 +17,9 @@ Please check against Pinta 1.0 (stable) and 1.1 (test) versions. A lot of this h
         <td> Working according to [1]</td>
     </tr>
     <tr>
-        <td>2.8</td>
+        <td>2.8.10</td>
         <td> - ? - </td>
-        <td> Not working according to [1] </td>
+        <td> Not working according to [1], Working but unstable according to [2] </td>
     </tr>
     <tr>
         <td>2.10.8</td>
@@ -53,7 +53,7 @@ Please check against Pinta 1.0 (stable) and 1.1 (test) versions. A lot of this h
         <td> - ? - </td>
     </tr>
     <tr>
-        <td>2.8</td>
+        <td>2.8.10</td>
         <td> - ? - </td>
         <td> - ? - </td>
     </tr>
@@ -77,5 +77,5 @@ Please check against Pinta 1.0 (stable) and 1.1 (test) versions. A lot of this h
 ## References
 
 [1](https://groups.google.com/group/pinta/msg/40e14757179506c4?hl=en)
-
+[2](https://groups.google.com/group/pinta/msg/8fff5e4e7b2bba09?hl=en)
 
