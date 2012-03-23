@@ -14,22 +14,22 @@ Please check against Pinta 1.0 (stable) and 1.1 (test) versions. A lot of this h
     <tr>
         <td>2.6.7</td>
         <td> - ? - </td>
-        <td> Working according to [1]</td>
+        <td> Working according to [1], Not working according to [3]</td>
     </tr>
     <tr>
         <td>2.8.10</td>
         <td> Working but unstable according to [2]  </td>
-        <td> Not working according to [1] </td>
+        <td> Not working according to [1], Not working according to [3] </td>
     </tr>
     <tr>
         <td>2.10.8</td>
         <td> - ? - </td>
-        <td> Not working according to [1] </td>
+        <td> Not working according to [1], Not working according to [3] </td>
     </tr>
     <tr>
         <td>2.10.9</td>
         <td> - ? - </td>
-        <td> Not working according to [1] </td>
+        <td> Not working according to [1], Not working according to [3] </td>
     </tr>
     <tr>
         <td>2.11</td>
@@ -50,7 +50,7 @@ Please check against Pinta 1.0 (stable) and 1.1 (test) versions. A lot of this h
     <tr>
         <td>2.6.7</td>
         <td> - ? - </td>
-        <td> - ? - </td>
+        <td> Opens but crashes according to [3] </td>
     </tr>
     <tr>
         <td>2.8.10</td>
@@ -75,7 +75,7 @@ Please check against Pinta 1.0 (stable) and 1.1 (test) versions. A lot of this h
 </table>
 
 ## References
-
-[1](https://groups.google.com/group/pinta/msg/40e14757179506c4?hl=en)
-[2](https://groups.google.com/group/pinta/msg/8fff5e4e7b2bba09?hl=en)
-
+ 
+* [1 - Exact versions not specified](https://groups.google.com/group/pinta/msg/40e14757179506c4?hl=en)
+* [2](https://groups.google.com/group/pinta/msg/8fff5e4e7b2bba09?hl=en)
+* [3 - Exact versions not specified] (https://groups.google.com/group/pinta/msg/844cbd1003b8196e?hl=en)
