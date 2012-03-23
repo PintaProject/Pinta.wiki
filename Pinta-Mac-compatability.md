@@ -18,8 +18,8 @@ Please check against Pinta 1.0 (stable) and 1.1 (test) versions. A lot of this h
     </tr>
     <tr>
         <td>2.8.10</td>
-        <td> - ? - </td>
-        <td> Not working according to [1], Working but unstable according to [2] </td>
+        <td> Working but unstable according to [2]  </td>
+        <td> Not working according to [1] </td>
     </tr>
     <tr>
         <td>2.10.8</td>
