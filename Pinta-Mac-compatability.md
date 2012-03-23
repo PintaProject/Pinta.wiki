@@ -14,17 +14,22 @@ Please check against Pinta 1.0 (stable) and 1.1 (test) versions. A lot of this h
     <tr>
         <td>2.6.7</td>
         <td> - ? - </td>
-        <td> - ? - </td>
+        <td> Working according to [1]</td>
     </tr>
     <tr>
         <td>2.8</td>
         <td> - ? - </td>
-        <td> - ? - </td>
+        <td> Not working according to [1] </td>
     </tr>
     <tr>
         <td>2.10.8</td>
         <td> - ? - </td>
+        <td> Not working according to [1] </td>
+    </tr>
+    <tr>
+        <td>2.10.9</td>
         <td> - ? - </td>
+        <td> Not working according to [1] </td>
     </tr>
     <tr>
         <td>2.11</td>
@@ -58,8 +63,19 @@ Please check against Pinta 1.0 (stable) and 1.1 (test) versions. A lot of this h
         <td> - ? - </td>
     </tr>
     <tr>
+        <td>2.10.9</td>
+        <td> - ? - </td>
+        <td> - ? - </td>
+    </tr>
+    <tr>
         <td>2.11</td>
         <td> - ? - </td>
         <td> - ? - </td>
     </tr>
 </table>
+
+## References
+
+[1](https://groups.google.com/group/pinta/msg/40e14757179506c4?hl=en)
+
+
