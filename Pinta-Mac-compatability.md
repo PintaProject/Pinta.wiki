@@ -1,0 +1,65 @@
+# Table of Pinta/Mac OS/Mono versions
+
+Please check against Pinta 1.0 (stable) and 1.1 (test) versions. A lot of this has been tested already, and is recorded on the mailing list. This is an attempt to organise the data and will initially be populated with info gleaned from the mailing list.
+
+## Pinta 1.1 Test version
+
+<table>
+    <tr>
+        <td>Mono Version</td>
+        <td>OS X 10.6 Snow Leopard</td>
+        <td>OS X 10.7 Lion</td>
+    </tr>
+
+    <tr>
+        <td>2.6.7</td>
+        <td> - ? - </td>
+        <td> - ? - </td>
+    </tr>
+    <tr>
+        <td>2.8</td>
+        <td> - ? - </td>
+        <td> - ? - </td>
+    </tr>
+    <tr>
+        <td>2.10.8</td>
+        <td> - ? - </td>
+        <td> - ? - </td>
+    </tr>
+    <tr>
+        <td>2.11</td>
+        <td> - ? - </td>
+        <td> - ? - </td>
+    </tr>
+</table>
+
+## Pinta 1.0 Stable version
+
+<table>
+    <tr>
+        <td>Mono Version</td>
+        <td>OS X 10.6 Snow Leopard</td>
+        <td>OS X 10.7 Lion</td>
+    </tr>
+
+    <tr>
+        <td>2.6.7</td>
+        <td> - ? - </td>
+        <td> - ? - </td>
+    </tr>
+    <tr>
+        <td>2.8</td>
+        <td> - ? - </td>
+        <td> - ? - </td>
+    </tr>
+    <tr>
+        <td>2.10.8</td>
+        <td> - ? - </td>
+        <td> - ? - </td>
+    </tr>
+    <tr>
+        <td>2.11</td>
+        <td> - ? - </td>
+        <td> - ? - </td>
+    </tr>
+</table>
