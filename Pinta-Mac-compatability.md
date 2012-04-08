@@ -21,7 +21,7 @@ Please check against Pinta 1.0 (stable) and 1.1 v4 (test) versions. A lot of thi
     <tr>
         <td>2.8.10</td>
         <td> Working but unstable according to [2]  </td>
-        <td> Not working according to [1], Not working according to [3] </td>
+        <td> Not working according to [1], Not working according to [3], working well  according to [4] </td>
         <td> - ? - </td>
     </tr>
     <tr>
@@ -91,3 +91,4 @@ Please check against Pinta 1.0 (stable) and 1.1 v4 (test) versions. A lot of thi
 * [1 - Exact versions not specified](https://groups.google.com/group/pinta/msg/40e14757179506c4?hl=en)
 * [2](https://groups.google.com/group/pinta/msg/8fff5e4e7b2bba09?hl=en)
 * [3 - Exact versions not specified] (https://groups.google.com/group/pinta/msg/844cbd1003b8196e?hl=en)
+* [4 - 1.1 v4] (https://groups.google.com/group/pinta/msg/79fd699c229f31cc?hl=en)
