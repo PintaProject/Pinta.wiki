@@ -1,0 +1,19 @@
+# Release Checklist
+
+* Ensure that all bugs targeted for the [next
+  release](https://launchpad.net/pinta/+milestones) have been fixed.
+* Pull in the updated translations from
+  [Launchpad](https://translations.launchpad.net/pinta/trunk/+pots/po).
+* Update the list of contributors (Pinta/Dialogs/AboutDialog.cs).
+* Create a release branch (e.g. `release-1.4`) so that development may continue on the master branch.
+* Create builds for each platform:
+    * Linux: `make dist` and `make dist-zip`
+    * OS X: `make releaseosx`
+    * Windows: TODO
+    * Ubuntu: TODO
+* Write release notes, including a list of bug fixes, new features, and any changes to dependencies that may affect distro packages.
+* Upload files to the [downloads page](https://github.com/PintaProject/Pinta/downloads), and update the [stable PPA](https://launchpad.net/~pinta-maintainers/+archive/pinta-stable).
+* Update the [website](http://www.pinta-project.com/).
+* Send an announcement to the mailing list.
+* Create a [tag](https://github.com/PintaProject/Pinta/tags) for the release.
+* Bump version numbers for the next round of development ([example](https://github.com/PintaProject/Pinta/commit/8eec)).
