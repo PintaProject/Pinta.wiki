@@ -52,6 +52,7 @@ namespace MyFirstAddin
 ### Add-in Information
 
 You will also need to provide some basic information about your add-in so that Pinta can display it in the Add-in Manager dialog. Create a file named `.addin.xml`, add it to your add-in project, and set its **Build Action** to **Embedded Resource**.
+![Creating the .addin.xml file](images/creating_addin_xml.png)
 
 A simple add-in description looks like this:
 
@@ -81,3 +82,5 @@ A simple add-in description looks like this:
 ### Build and Run Your Add-in!
 
 Now, you can compile your add-in and place it in the same directory as the Pinta executable. When you start Pinta, the "Initializing my addin." message should appear in the console, and your add-in should be visible in the Add-in Manager!
+
+![Creating a Project](images/addin_manager.png)
