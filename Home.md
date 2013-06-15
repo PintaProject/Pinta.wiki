@@ -1,3 +1,12 @@
-Welcome to the Pinta wiki! There's not much here right now, as it's only used for jotting down stuff relating to development.
+This wiki contains information for developers. If you're a user, please visit the [Pinta website](http://pinta-project.com/) for more information.
 
-* [Release Checklist](https://github.com/PintaProject/Pinta/wiki/Release-Checklist)
+## Contributing
+
+TODO
+
+## Writing an Add-in
+
+TODO
+
+## Project Maintainers
+* See the [Release Checklist](https://github.com/PintaProject/Pinta/wiki/Release-Checklist) page.
