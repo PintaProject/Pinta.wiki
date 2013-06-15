@@ -4,9 +4,9 @@ This wiki contains information for developers. If you're a user, please visit th
 
 TODO
 
-## Writing an Add-in
+## Add-in Developers
 
-TODO
+* [Writing an Add-in] (https://github.com/PintaProject/Pinta/wiki/Getting-Started:-Writing-an-Addin)
 
 ## Project Maintainers
-* See the [Release Checklist](https://github.com/PintaProject/Pinta/wiki/Release-Checklist) page.
+See the [Release Checklist](https://github.com/PintaProject/Pinta/wiki/Release-Checklist) page.
