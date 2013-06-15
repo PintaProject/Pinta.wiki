@@ -1,4 +1,4 @@
-This guide will demonstrate how to write a basic add-in.
+This guide will demonstrate how to write a basic add-in. To see a complete example of an add-in, visit https://github.com/PintaProject/PintaDemoExtension.
 
 ### Create a New Project
 
