@@ -3,6 +3,7 @@ This guide will demonstrate how to write a basic add-in.
 ### Create a New Project
 
 In Visual Studio or MonoDevelop, create a new .NET 4.0 Class Library project.
+![Creating a Project](images/creating_project.png)
 
 ### Reference Assemblies
 
