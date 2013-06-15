@@ -1,0 +1,1 @@
+This guide will demonstrate how to write a basic add-in.
