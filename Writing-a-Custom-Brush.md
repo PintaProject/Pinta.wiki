@@ -85,7 +85,7 @@ For other examples of brushes, you can look at the source code of the default br
 
 ### Registering the Brush
 
-We've now written a brush, but we haven't told Pinta about it yet. In the `IExtension` subclass, we need to call `PintaCore.PaintBrushes.AddPaintBrush` to register the brush, and `PintaCore.PaintBrushes.RemoveInstanceOfPaintBrush` to unregister the brush:
+We've now written a brush, but we haven't told Pinta about it yet. In the `IExtension` subclass, we need to call `PintaCore.PaintBrushes.AddPaintBrush` to register the brush, and call `PintaCore.PaintBrushes.RemoveInstanceOfPaintBrush` to unregister the brush:
 
 ```csharp
 using System;
