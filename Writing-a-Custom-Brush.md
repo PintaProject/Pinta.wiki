@@ -29,6 +29,10 @@ All brushes inherit from `Pinta.Core.BasePaintBrush`. There are two required met
 Let's add these - for now, we won't do anything in the `OnMouseMove` method, so we'll just return the empty rectangle:
 
 ```csharp
+using System;
+using Mono.Addins;
+using Pinta.Core;
+
 namespace BlockBrush
 {
     public class BlockBrush : BasePaintBrush
@@ -42,6 +46,33 @@ namespace BlockBrush
                                                       int lastX, int lastY)
         {
             return Gdk.Rectangle.Zero;
+        }
+    }
+}
+```
+
+### Implementing the Brush
+### Registering the Brush
+
+We've now written a brush, but we haven't told Pinta about it yet. In the `IExtension` subclass, we need to call `PintaCore.PaintBrushes.AddPaintBrush` to register the brush, and `PintaCore.PaintBrushes.RemoveInstanceOfPaintBrush` to unregister the brush:
+
+```csharp
+using System;
+using Pinta.Core;
+
+namespace BlockBrush
+{
+    [Mono.Addins.Extension]
+    public class BlockBrushExtension : IExtension
+    {
+        public void Initialize ()
+        {
+            PintaCore.PaintBrushes.AddPaintBrush (new BlockBrush ());
+        }
+
+        public void Uninitialize ()
+        {
+            PintaCore.PaintBrushes.RemoveInstanceOfPaintBrush (typeof (BlockBrush));
         }
     }
 }
