@@ -79,6 +79,10 @@ protected override Gdk.Rectangle OnMouseMove (Cairo.Context g, Cairo.Color strok
 }
 ```
 
+### Other Examples
+
+For other examples of brushes, you can look at the source code of the default brushes that are shipped with Pinta: https://github.com/PintaProject/Pinta/tree/master/Pinta.Tools/Brushes
+
 ### Registering the Brush
 
 We've now written a brush, but we haven't told Pinta about it yet. In the `IExtension` subclass, we need to call `PintaCore.PaintBrushes.AddPaintBrush` to register the brush, and `PintaCore.PaintBrushes.RemoveInstanceOfPaintBrush` to unregister the brush:
