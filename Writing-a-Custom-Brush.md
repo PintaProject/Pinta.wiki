@@ -78,9 +78,11 @@ namespace BlockBrush
 }
 ```
 
-Now, we can load Pinta and see our brush in the toolbar of the Paintbrush tool.
+Now, we can load Pinta and see our brush in the toolbar of the Paintbrush tool:
+
 ![Paintbrush Toolbar](images/brush_list.png)
 
 Let's test it out!
+
 ![Brush Demo](images/brush_demo.png)
 
