@@ -8,6 +8,7 @@ TODO
 
 * [Writing an Add-in] (https://github.com/PintaProject/Pinta/wiki/Getting-Started:-Writing-an-Addin)
 * [Writing a Custom Brush] (https://github.com/PintaProject/Pinta/wiki/Writing-a-Custom-Brush)
+* [Writing a File Format Add-in] (https://github.com/PintaProject/Pinta/wiki/Writing-a-File-Format-Addin)
 
 ## Project Maintainers
 See the [Release Checklist](https://github.com/PintaProject/Pinta/wiki/Release-Checklist) page.
