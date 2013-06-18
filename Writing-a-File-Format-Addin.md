@@ -61,6 +61,52 @@ namespace WebPAddin
 }
 ```
 
+### Registering the File Format
+
+Before we go much further with implementing the add-in, we'll need to register the file format with Pinta so that we'll be able to test it out and debug it.
+
+In the `IExtension` subclass, we need to call `PintaCore.System.ImageFormats.RegisterFormat` with a `FormatDescriptor` in order to register our file format, and call `PintaCore.System.ImageFormats.UnregisterFormatByExtension` with the file extension to unregister the file format.
+
+The `FormatDescriptor` constructor takes four arguments:
+* `displayPrefix` is a descriptive name for the file format, and will be displayed in the Save dialog's file filter. Some example names are "WebP", "OpenRaster", and "JPEG".
+* `extensions` is a list of the supported file extensions (for example, `{"jpeg", "JPEG", "jpg", "JPG"}`).
+* `importer` is the `IImageImporter` for the format, or `null` if importing is not supported.
+* `exporter` is the `IImageExporter` for the format, or `null` if exporting is not supported.
+
+```csharp
+using System;
+using Pinta.Core;
+
+namespace WebPAddin
+{
+    [Mono.Addins.Extension]
+    public class WebPExtension : IExtension
+    {
+        public void Initialize ()
+        {
+            PintaCore.System.ImageFormats.RegisterFormat (
+                    new FormatDescriptor("WebP", new string[] {"webp"},
+                                         new WebPImporter (), new WebPExporter ()));
+        }
+
+        public void Uninitialize ()
+        {
+            PintaCore.System.ImageFormats.UnregisterFormatByExtension ("webp");
+        }
+    }
+}
+```
+
+Now, we can load Pinta and see our file format in the file dialog:
+
+### Implementing the Importer
+
+TODO
+
+### Implementing the Exporter
+
+TODO
+
 ### Other Examples
 
 For other examples, you can take a look at the file format importers and exporters that are shipped with Pinta: https://github.com/PintaProject/Pinta/tree/master/Pinta.Core/ImageFormats
