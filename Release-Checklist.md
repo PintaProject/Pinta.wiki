@@ -14,6 +14,7 @@
     * Ubuntu: TODO
 * Write release notes, including a list of bug fixes, new features, and any changes to dependencies that may affect distro packages.
 * Upload files to the [downloads page](https://github.com/PintaProject/Pinta/downloads), and update the [stable PPA](https://launchpad.net/~pinta-maintainers/+archive/pinta-stable).
+* Add the new release to the add-in repository.
 * Update the [website](http://www.pinta-project.com/).
 * Send an announcement to the mailing list.
 * Create a [tag](https://github.com/PintaProject/Pinta/tags) for the release.
