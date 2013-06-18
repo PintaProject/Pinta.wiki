@@ -99,6 +99,8 @@ namespace WebPAddin
 
 Now, we can load Pinta and see our file format in the file dialog:
 
+![File Dialog](images/file_format_register.png)
+
 ### Implementing the Importer
 
 TODO
