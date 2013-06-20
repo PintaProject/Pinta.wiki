@@ -174,7 +174,7 @@ public Pixbuf LoadThumbnail (string filename, int maxWidth, int maxHeight, Gtk.W
 
 TODO
 
-### Other Examples
+### <a name="other-examples"/> Other Examples
 
 For other examples, you can take a look at the file format importers and exporters that are shipped with Pinta: https://github.com/PintaProject/Pinta/tree/master/Pinta.Core/ImageFormats
 
