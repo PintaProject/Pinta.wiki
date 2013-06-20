@@ -172,7 +172,58 @@ public Pixbuf LoadThumbnail (string filename, int maxWidth, int maxHeight, Gtk.W
 
 ### Implementing the Exporter
 
-TODO
+When saving WebP files, we need to ask the user to choose a quality setting. In order to make the user experience better, we'll save their chosen quality setting to Pinta's settings file, and use it as the default when the dialog is next shown. For more information on Pinta's settings API, see [Saving and Loading Settings] [4]. Additionally, we also check `PintaCore.Workspace.ActiveDocument.HasBeenSavedInSession` to avoid repeatedly prompting the user for the quality setting each time they save the document. Finally, we open up our `Gtk.Dialog` [subclass] [5] and get the quality setting from the user.
+
+Now that we're ready to save the file, we call `document.GetFlattenedImage()` to get a `Cairo.ImageSurface` with all of the layers merged together. We then call a method in the `libwebp` library to encode the image data into the WebP format, and save it to the specified filename. Finally, we save the user's chosen quality setting, and we're done!
+
+``` csharp
+public void Export (Document document, string fileName, Window parent)
+{
+    // Retrieve the last quality factor setting the user selected, or the default value.
+    int quality_factor = PintaCore.Settings.GetSetting<int> (WebPQualityFactorSetting,
+            DefaultQualityFactor);
+
+    // Don't repeatedly prompt the user after they've already selected a
+    // quality setting for this document.
+    if (!PintaCore.Workspace.ActiveDocument.HasBeenSavedInSession) {
+        var dialog = new WebPSettingsDialog (parent, quality_factor);
+        try {
+            if ((ResponseType)dialog.Run () == ResponseType.Ok) {
+                quality_factor = dialog.QualityFactor;
+            } else {
+                return;
+            }
+        } finally {
+            dialog.Destroy ();
+        }
+    }
+
+    // Merge all of the layers and convert the image to WebP.
+    using (var surface = document.GetFlattenedImage ()) {
+        var output = IntPtr.Zero;
+
+        try {
+            uint length = NativeMethods.WebPEncodeBGRA (surface.Data, surface.Width, surface.Height,
+                    surface.Stride, 80, ref output);
+            byte[] data = new byte[length];
+            Marshal.Copy (output, data, 0, (int)length);
+            // The caller is responsible for calling free() with the array allocated by WebPEncodeBGRA.
+            NativeMethods.Free (output);
+
+            // Save the encoded data to the file.
+            File.WriteAllBytes (fileName, data);
+
+        } catch (DllNotFoundException) {
+            NativeMethods.ShowErrorDialog (parent);
+            return;
+        }
+    }
+
+    // Save the chosen quality setting to Pinta's settings file so that it
+    // can be the default the next time a file is saved.
+    PintaCore.Settings.PutSetting (WebPQualityFactorSetting, quality_factor);
+}
+```
 
 ### <a name="other-examples"/> Other Examples
 
@@ -181,3 +232,5 @@ For other examples, you can take a look at the file format importers and exporte
 [1]: https://developers.google.com/speed/webp/
 [2]: https://github.com/PintaProject/Pinta/blob/master/Pinta.Core/ImageFormats/OraFormat.cs
 [3]: https://github.com/PintaProject/WebPAddin/blob/master/WebPAddin/WebPImporter.cs
+[4]: https://github.com/PintaProject/Pinta/wiki/Saving-and-Loading-Settings
+[5]: https://github.com/PintaProject/WebPAddin/blob/master/WebPAddin/WebPSettingsDialog.cs
