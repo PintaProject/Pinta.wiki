@@ -10,5 +10,9 @@ TODO
 * [Writing a Custom Brush] (https://github.com/PintaProject/Pinta/wiki/Writing-a-Custom-Brush)
 * [Writing a File Format Add-in] (https://github.com/PintaProject/Pinta/wiki/Writing-a-File-Format-Addin)
 
+## General Development Information
+
+* [Saving and Loading Settings] (https://github.com/PintaProject/Pinta/wiki/Saving-and-Loading-Settings)
+
 ## Project Maintainers
 See the [Release Checklist](https://github.com/PintaProject/Pinta/wiki/Release-Checklist) page.
