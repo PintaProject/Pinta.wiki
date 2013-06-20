@@ -103,7 +103,72 @@ Now, we can load Pinta and see our file format in the file dialog:
 
 ### Implementing the Importer
 
-TODO
+Our `Import` method looks like this:
+``` csharp
+public void Import (string filename, Gtk.Window parent)
+{
+    int width = -1, height = -1, stride = -1;
+    byte[] image_data = null;
+
+    if (!LoadImage (filename, ref image_data, ref width, ref height, ref stride, parent))
+        return;
+
+    // Create a new document and add an initial layer.
+    Document doc = PintaCore.Workspace.CreateAndActivateDocument (filename, new Size (width, height));
+    doc.HasFile = true;
+    doc.Workspace.CanvasSize = doc.ImageSize;
+    Layer layer = doc.AddNewLayer (Path.GetFileName (filename));
+
+    // Copy over the image data to the layer's surface.
+    CopyToSurface (image_data, layer.Surface);
+}
+```
+
+`LoadImage` is a helper function that loads a WebP image into an array of bytes (in BGRA order) and returns the height and width of the image. You can view the implementation in the [WebPImporter source code] [3]. We also pass the parent window to `LoadImage`, since that method will display a helpful error message to the user if the `libwebp` library could not be found on their system.
+
+If we were able to load the image successfully, we now create a new document in Pinta with the same height and width as the image. The name of the document will be the same as the filename, and we set `HasFile` to true so that saving the document will not prompt the user for a new filename. Then, we add an initial layer, and copy over the data from our BGRA array to the layer's surface using the `CopyToSurface` helper method:
+
+``` csharp
+private static unsafe void CopyToSurface (byte[] image_data, Cairo.ImageSurface surf)
+{
+    if (image_data.Length != surf.Data.Length)
+        throw new ArgumentException ("Mismatched image sizes");
+
+    surf.Flush ();
+
+    ColorBgra* dst = (ColorBgra *)surf.DataPtr;
+    int len = image_data.Length / ColorBgra.SizeOf;
+
+    fixed (byte *src_bytes = image_data) {
+        ColorBgra *src = (ColorBgra *)src_bytes;
+
+        for (int i = 0; i < len; ++i) {
+            *dst++ = *src++;
+        }
+    }
+
+    surf.MarkDirty ();
+}
+```
+
+There are other ways to copy image data onto the layer's surface - see [Other Examples] (#other-examples) for more information.
+
+Our implementation of `LoadThumbnail` is very similar. In the case of the WebP format, there isn't a more efficient way of loading a thumbnail, so we'll just reuse the same method from above. After loading the image data, we create a new `Cairo.ImageSurface` from the data and convert it to a `Gdk.Pixbuf`.
+
+``` csharp
+public Pixbuf LoadThumbnail (string filename, int maxWidth, int maxHeight, Gtk.Window parent)
+{
+    int width = -1, height = -1, stride = -1;
+    byte[] image_data = null;
+
+    if (!LoadImage (filename, ref image_data, ref width, ref height, ref stride, parent))
+        return null;
+
+    using (var surf = new Cairo.ImageSurface (image_data, Cairo.Format.ARGB32, width, height, stride)) {
+        return surf.ToPixbuf ();
+    }
+}
+```
 
 ### Implementing the Exporter
 
@@ -115,3 +180,4 @@ For other examples, you can take a look at the file format importers and exporte
 
 [1]: https://developers.google.com/speed/webp/
 [2]: https://github.com/PintaProject/Pinta/blob/master/Pinta.Core/ImageFormats/OraFormat.cs
+[3]: https://github.com/PintaProject/WebPAddin/blob/master/WebPAddin/WebPImporter.cs
