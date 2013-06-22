@@ -14,6 +14,7 @@ TODO
 ## General Development Information
 
 * [Saving and Loading Settings] (https://github.com/PintaProject/Pinta/wiki/Saving-and-Loading-Settings)
+* [SimpleEffectDialog Reference] (https://github.com/PintaProject/Pinta/wiki/SimpleEffectDialog-Reference)
 
 ## Project Maintainers
 See the [Release Checklist](https://github.com/PintaProject/Pinta/wiki/Release-Checklist) page.
