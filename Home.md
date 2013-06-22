@@ -7,6 +7,7 @@ TODO
 ## Add-in Developers
 
 * [Writing an Add-in] (https://github.com/PintaProject/Pinta/wiki/Getting-Started:-Writing-an-Addin)
+* [Writing an Effect] (https://github.com/PintaProject/Pinta/wiki/Writing-an-Effect-or-Adjustment)
 * [Writing a Custom Brush] (https://github.com/PintaProject/Pinta/wiki/Writing-a-Custom-Brush)
 * [Writing a File Format Add-in] (https://github.com/PintaProject/Pinta/wiki/Writing-a-File-Format-Addin)
 
