@@ -6,6 +6,8 @@ All of the widgets will automatically use the current value of their associated 
 
 When creating the dialog, Pinta will automatically generate a label for each property based on its name. For example, a property named `MyValue` will have a label of `"My Value"`. You can use the `Caption` attribute to specify a different name, and you can also use the `Hint` attribute to provide a helpful description that appears below the widget.
 
+![Common Attributes Example](images/common_attributes.png)
+
 ### Integer/Double Slider
 
 For `int` or `double` properties, a slider widget will be created. You can use the `MinimumValue` and `MaximumValue` attributes to control the range of the slider, and the `IncrementValue` attribute to specify the step size of the slider. For `double`, you can also use the `DigitsValue` attribute to control the number of decimal places.
@@ -103,6 +105,8 @@ public class MyEffectData : EffectData
 };
 ```
 
+![StaticList Combobox Example](images/static_list.png)
+
 For an `enum` property, a combobox will be automatically created using the enum values.
 
 ``` csharp
@@ -118,3 +122,5 @@ public class MyEffectData : EffectData
     public MyEnum Enum;
 };
 ```
+
+![Enum Combobox Example](images/enum_combobox.png)
