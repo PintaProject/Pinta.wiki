@@ -6,6 +6,14 @@ All of the widgets will automatically use the current value of their associated 
 
 When creating the dialog, Pinta will automatically generate a label for each property based on its name. For example, a property named `MyValue` will have a label of `"My Value"`. You can use the `Caption` attribute to specify a different name, and you can also use the `Hint` attribute to provide a helpful description that appears below the widget.
 
+``` csharp
+public class MyEffectData : EffectData
+{
+    [Caption ("My Caption"), Hint ("My Hint")]
+    public int MyValue = 42;
+};
+```
+
 ![Common Attributes Example](images/common_attributes.png)
 
 ### Integer/Double Slider
