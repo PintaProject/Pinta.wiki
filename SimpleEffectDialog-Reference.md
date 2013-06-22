@@ -21,6 +21,9 @@ public class MyEffectData : EffectData
     public double DoubleValue = 1.0;
 };
 ```
+
+![Sliders](images/sliders.png)
+
 ### Random Seed
 
 If an `int` property is named `"Seed"`, it will create a "Reseed" button instead of a slider. Use this if your effect requires a random value.
@@ -31,6 +34,9 @@ public class MyEffectData : EffectData
     public int Seed;
 };
 ```
+
+![Reseed Button](images/reseed.png)
+
 ### Angle Picker
 
 If a `double` property is named `"Angle"` or `"Rotation"`, an angle picker will be created instead of a slider.
@@ -43,6 +49,8 @@ public class MyEffectData : EffectData
 };
 ```
 
+![Angle Picker Widget](images/angle_picker.png)
+
 ### Checkbox
 
 For `bool` properties, a checkbox will be created.
@@ -53,6 +61,8 @@ public class MyEffectData : EffectData
     public bool Invert;
 };
 ```
+
+![Checkbox Widget](images/checkbox.png)
 
 ### Point Picker
 
@@ -65,6 +75,8 @@ public class MyEffectData : EffectData
 };
 ```
 
+![Point Picker Widget](images/point_picker.png)
+
 ### Offset Picker
 For `Cairo.PointD` properties, a widget will be created that allows the user to specify an offset from the center of the canvas. The coordinates will be normalized, so that `(-1, -1)` is the top left corner and `(1, 1)` is the bottom right corner.
 
@@ -74,6 +86,8 @@ public class MyEffectData : EffectData
     public Cairo.PointD Offset;
 };
 ```
+
+![Offset Picker Widget](images/offset_picker.png)
 
 ### Combo Box
 TODO
