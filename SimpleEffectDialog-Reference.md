@@ -1,11 +1,10 @@
-The `SimpleEffectDialog` class will automatically generate a dialog for your effect based on the fields in the  effect's `EffectData`.
+The `SimpleEffectDialog` class will automatically generate a dialog for your effect based on the properties in the  effect's `EffectData`.
 
-### Captions
-TODO
-### Default Values
-TODO
-### Common Attributes
-TODO
+### Default Values and Common Attributes
+
+All of the widgets will automatically use the current value of their associated property as the default value.
+
+When creating the dialog, Pinta will automatically generate a label for each property based on its name. For example, a property named `MyValue` will have a label of `"My Value"`. You can use the `Caption` attribute to specify a different name, and you can also use the `Hint` attribute to provide a helpful description that appears below the widget.
 
 ### Integer/Double Slider
 
@@ -90,4 +89,32 @@ public class MyEffectData : EffectData
 ![Offset Picker Widget](images/offset_picker.png)
 
 ### Combo Box
-TODO
+
+There are two ways to create a combobox. For a `string` property with the `StaticList` attribute, a combobox will be be created using the keys of the dictionary specified in the attribute.
+
+``` csharp
+public class MyEffectData : EffectData
+{
+    public static Dictionary<string, object> TheOptions = new Dictionary<string, object> () {
+        {"Option 1", 1}, {"Option 2", 2}, {"Option 3", 3}
+    };
+    [StaticList ("TheOptions")]
+    public string Options = "Option 1";
+};
+```
+
+For an `enum` property, a combobox will be automatically created using the enum values.
+
+``` csharp
+public class MyEffectData : EffectData
+{
+    public enum MyEnum
+    {
+        Option1,
+        Option2,
+        Option3
+    }
+
+    public MyEnum Enum;
+};
+```
