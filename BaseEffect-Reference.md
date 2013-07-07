@@ -2,7 +2,8 @@ The `BaseEffect` class provides several methods that can be used to specify how 
 
 #### Name
 
-`BaseEffect.Name` is abstract, so every effect must implement it:
+This specifies the name of the effect, and is used in the Adjustments/Effects menu and in the History pad. This property is abstract, so every effect must implement it:
+
 ``` csharp
 public override string Name {
     get { return AddinManager.CurrentLocalizer.GetString ("My Effect"); }
