@@ -100,6 +100,7 @@ public override string EffectMenuCategory {
 
 We can now run Pinta and test out our effect! The effect now shows up in the Effects->Stylize menu, and we can run it on an image to see the results:
 
-TODO - add images
+![Effect Menu](images/effect_menu.png)
+![Night Vision Example](images/night_vision_example.png)
 
 Note that all you had to do was specify the algorithm that your effect uses and Pinta handled the rest. It handled all the painting and even added your action to the history pad so the user can undo the effect, without any additional code written by you. If the user had an area selected, only those pixels were passed to your effect. Also, if you have a CPU with multiple cores, Pinta even broke the task up in to multiple threads and ran each one on a different core!
