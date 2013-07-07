@@ -1,0 +1,1 @@
+The `BaseEffect` class provides several methods that can be used to specify how your effect should be presented to the user. 
