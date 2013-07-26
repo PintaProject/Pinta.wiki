@@ -8,6 +8,7 @@ TODO
 
 * [Writing an Add-in] (https://github.com/PintaProject/Pinta/wiki/Getting-Started:-Writing-an-Addin)
 * [Writing an Effect] (https://github.com/PintaProject/Pinta/wiki/Writing-an-Effect-or-Adjustment)
+    * [Writing a Configurable Effect] (https://github.com/PintaProject/Pinta/wiki/Writing-a-Configurable-Effect)
     * [BaseEffect Reference] (https://github.com/PintaProject/Pinta/wiki/BaseEffect-Reference)
     * [SimpleEffectDialog Reference] (https://github.com/PintaProject/Pinta/wiki/SimpleEffectDialog-Reference)
 * [Writing a Custom Brush] (https://github.com/PintaProject/Pinta/wiki/Writing-a-Custom-Brush)
