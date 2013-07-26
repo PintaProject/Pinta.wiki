@@ -12,7 +12,22 @@ public override string Name {
 
 #### Icon
 
-TODO - see https://bugs.launchpad.net/pinta/+bug/1198593
+This specifies the name of the effect's icon, which is used in the Adjustments/Effects menu and in the History pad. If this property is not overriden, a default icon will be provided. In order for Pinta to be able to load the icon, you should add the image to your project as an `EmbeddedResource` and then add it to the GTK icon set:
+
+``` csharp
+public class MyEffect : BaseEffect
+{
+    static MyEffect () {
+        Gtk.IconFactory factory = new Gtk.IconFactory ();
+        factory.Add ("MyEffect.MyIcon.png", new Gtk.IconSet (Gdk.Pixbuf.LoadFromResource ("MyEffect.MyIcon.png")));
+        factory.AddDefault ();
+    }
+
+    public override string Icon {
+        get { return "MyEffect.MyIcon.png"; }
+    }
+}
+```
 
 #### EffectMenuCategory
 
