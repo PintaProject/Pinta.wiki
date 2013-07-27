@@ -6,7 +6,11 @@ TODO
 
 ## Add-in Developers
 
+### General Information
 * [Writing an Add-in] (https://github.com/PintaProject/Pinta/wiki/Getting-Started:-Writing-an-Addin)
+* [Making Your Add-in Translatable] (https://github.com/PintaProject/Pinta/wiki/Making-Your-Addin-Translatable)
+
+### Types of Add-ins
 * [Writing an Effect] (https://github.com/PintaProject/Pinta/wiki/Writing-an-Effect-or-Adjustment)
     * [Writing a Configurable Effect] (https://github.com/PintaProject/Pinta/wiki/Writing-a-Configurable-Effect)
     * [BaseEffect Reference] (https://github.com/PintaProject/Pinta/wiki/BaseEffect-Reference)
