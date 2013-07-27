@@ -2,7 +2,8 @@ This wiki contains information for developers. If you're a user, please visit th
 
 ## Contributing
 
-TODO
+TODO - Pull Requests
+TODO - Translations
 
 ## Add-in Developers
 
