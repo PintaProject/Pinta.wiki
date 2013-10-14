@@ -5,7 +5,7 @@
 * Pull in the updated translations from
   [Launchpad](https://translations.launchpad.net/pinta/trunk/+pots/po).
 * Update the list of contributors (Pinta/Dialogs/AboutDialog.cs).
-* Ensure that the copyright year is up to date.
+* Ensure that the copyright year in the About Dialog is up to date.
 * Create a release branch (e.g. `release-1.4`) so that development may continue on the master branch.
 * Create builds for each platform:
     * Linux: `make dist` and `make dist-zip`
