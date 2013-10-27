@@ -25,4 +25,4 @@ Here is an example configuration from the [Night Vision Effect] (https://github.
 
 This part is quite simple: Go to [the Pinta Add-in repository](http://server.robpvn.net:8080/) (temporary url) and create an account by signing in with your openID provider (for example Google). Make sure that your add-in's source code is published to a public source control system (like GitHub, Gitorious or BitBucket). Choose "configure sources" and add the repo location.
 
-Go to the project page and wait for the project to build (refreshing the page might be a good idea), then click publish. Voila, your add-in is now available directly form inside every Pinta install out there. (If the build failed, you can check the build log for an indication of the reason why.)
+Go to the project page and wait for the project to build (refreshing the page might be a good idea), then click publish. Voila, your add-in is now available directly from inside every Pinta install out there. (If the build failed, you can check the build log for an indication of the reason why.)
