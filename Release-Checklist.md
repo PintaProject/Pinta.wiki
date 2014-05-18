@@ -18,4 +18,4 @@
 * Update the [website](http://www.pinta-project.com/).
 * Send an announcement to the mailing list.
 * Create a [tag](https://github.com/PintaProject/Pinta/tags) for the release.
-* Bump version numbers for the next round of development ([example](https://github.com/PintaProject/Pinta/commit/34504fdc)).
+* Bump version numbers for the next round of development ([example](https://github.com/PintaProject/Pinta/commit/9522b01e)).
