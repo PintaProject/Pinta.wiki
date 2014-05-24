@@ -13,9 +13,9 @@
     * Windows: Build the Windows installer using Wix/PintaWix.sln.
     * Ubuntu: TODO
 * Write release notes, including a list of bug fixes, new features, and any changes to dependencies that may affect distro packages.
-* Upload files to the [downloads page](https://github.com/PintaProject/Pinta/downloads), and update the [stable PPA](https://launchpad.net/~pinta-maintainers/+archive/pinta-stable).
+* Add an entry and upload files to the [releases page](https://github.com/PintaProject/Pinta/releases), and also update the [stable PPA](https://launchpad.net/~pinta-maintainers/+archive/pinta-stable).
 * Add the new release to the add-in repository.
 * Update the [website](http://www.pinta-project.com/).
 * Send an announcement to the mailing list.
-* Create a [tag](https://github.com/PintaProject/Pinta/tags) for the release.
+* Create a [tag](https://github.com/PintaProject/Pinta/tags) for the release. This should be done automatically when the draft release (https://github.com/PintaProject/Pinta/releases) is published.
 * Bump version numbers for the next round of development ([example](https://github.com/PintaProject/Pinta/commit/9522b01e)).
