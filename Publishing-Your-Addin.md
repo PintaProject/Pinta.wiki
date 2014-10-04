@@ -1,28 +1,13 @@
 Once you have written an add-in, you can upload it to Pinta's add-in repository and make it available for other Pinta users to download and install.
 
-### Add-in Build Configuration
+### Packing your addin for install
 
-In the root folder of your add-in's repository, create a file named `addin-project.xml`. The add-in repository will use the information in this file when building and packaging your add-in. This file must specify the following information:
+You will need the mautil program from Mono.Addins (mono-addins-utils in your package manager). Run `mautil pack` on your addin DLL file to generate an mpack file. This file format is understood by Pinta's addin manager, and you can test that you have built it correclty by making a local install of the mpack file from the add-in manager.
 
-* Which version of Pinta to build against.
-* Which platforms to make the add-in available for. Normally, this should be `All`, but you can use `Linux`, `Mac`, or `Windows` if you have a platform-specific add-in.
-* The path to your add-in's dll.
-* The path to your add-in's `.sln` file.
-* Which build configuration to use when building the solution.
+###Publishing your addin
+Clone the [https://github.com/PintaProject/Pinta-Community-Addins](Pinta Community Addins) repository, and add the mpack file there according to the instructions. Then submit a pull request and when it is accepted, your add-in will be magically available to Pinta users worldwide! (Provided they're on 1.6 or later or have added the repository themselves.)
 
-Here is an example configuration from the [Night Vision Effect] (https://github.com/PintaProject/NightVisionEffect):
-``` xml
-<AddinProject appVersion="1.5">
-    <Project platforms="All">
-        <AddinFile>NightVisionAddin/bin/Debug/NightVisionAddin.dll</AddinFile>
-        <BuildFile>NightVisionAddin.sln</BuildFile>
-        <BuildConfiguration>Debug</BuildConfiguration>
-    </Project>
-</AddinProject>
-```
+#####Community Repository address
+If you're using Pinta 1.5 and want some add-in automagical goodness, add this url to your Add-Manager (Manage repositories -> Add)
 
-### Creating an Add-in Project
-
-This part is quite simple: Go to [the Pinta Add-in repository](http://server.robpvn.net:8080/) (temporary url) and create an account by signing in with your openID provider (for example Google). Make sure that your add-in's source code is published to a public source control system (like GitHub, Gitorious or BitBucket). Choose "configure sources" and add the repo location.
-
-Go to the project page and wait for the project to build (refreshing the page might be a good idea), then click publish. Voila, your add-in is now available directly from inside every Pinta install out there. (If the build failed, you can check the build log for an indication of the reason why.)
+http://pintaproject.github.io/Pinta-Community-Addins/repository
