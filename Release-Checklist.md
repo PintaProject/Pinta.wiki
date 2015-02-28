@@ -18,4 +18,4 @@
 * Update the [website](http://www.pinta-project.com/).
 * Send an announcement to the mailing list.
 * Create a [tag](https://github.com/PintaProject/Pinta/tags) for the release. This should be done automatically when the draft release (https://github.com/PintaProject/Pinta/releases) is published.
-* Bump version numbers for the next round of development ([example](https://github.com/PintaProject/Pinta/commit/9522b01e)).
+* Bump version numbers for the next round of development ([example](https://github.com/PintaProject/Pinta/commit/d20512fa)).
