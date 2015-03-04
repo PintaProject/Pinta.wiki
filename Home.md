@@ -22,6 +22,7 @@ TODO - Translations
 
 ## General Development Information
 
+* [Translations] (https://github.com/PintaProject/Pinta/wiki/Translations)
 * [Saving and Loading Settings] (https://github.com/PintaProject/Pinta/wiki/Saving-and-Loading-Settings)
 * [SimpleEffectDialog Reference] (https://github.com/PintaProject/Pinta/wiki/SimpleEffectDialog-Reference)
 
