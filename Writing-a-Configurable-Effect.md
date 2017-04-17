@@ -1,6 +1,6 @@
 Most effects and adjustments allow the user to customize settings to achieve the desired effect.
 
-This guide builds on the effect written in [Writing an Effect or Adjustment] (https://github.com/PintaProject/Pinta/wiki/Writing-an-Effect-or-Adjustment). In that sample, the effect provided a basic night vision effect. This guide will expand that effect to be configurable, so that the user can customize the brightness of the effect.
+This guide builds on the effect written in [Writing an Effect or Adjustment](https://github.com/PintaProject/Pinta/wiki/Writing-an-Effect-or-Adjustment). In that sample, the effect provided a basic night vision effect. This guide will expand that effect to be configurable, so that the user can customize the brightness of the effect.
 
 ### The Basics
 
@@ -91,4 +91,4 @@ Those settings produce the following dialog:
 
 ![Polar Inversion Dialog](images/polar_inversion_dialog.png)
 
-For a complete reference of the supported options, see [SimpleEffectDialog Reference] (https://github.com/PintaProject/Pinta/wiki/SimpleEffectDialog-Reference).
+For a complete reference of the supported options, see [SimpleEffectDialog Reference](https://github.com/PintaProject/Pinta/wiki/SimpleEffectDialog-Reference).
