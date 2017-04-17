@@ -1,6 +1,6 @@
 Pinta is translated into over 55 different languages, so you'll want to make sure that your add-in can be translated into other languages as well!
 
-This guide builds on the effect written in [Writing an Effect or Adjustment] (https://github.com/PintaProject/Pinta/wiki/Writing-an-Effect-or-Adjustment).
+This guide builds on the effect written in [Writing an Effect or Adjustment](https://github.com/PintaProject/Pinta/wiki/Writing-an-Effect-or-Adjustment).
 
 ### Providing Translations
 
