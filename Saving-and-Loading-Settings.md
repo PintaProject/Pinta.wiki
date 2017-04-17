@@ -18,4 +18,4 @@ To load a setting, call `PintaCore.Settings.GetSetting<T>` with your string iden
 
 ### Examples
 
-For an example of saving and loading settings, see the [WebP Add-in] (https://github.com/PintaProject/WebPAddin/blob/master/WebPAddin/WebPExporter.cs).
+For an example of saving and loading settings, see the [WebP Add-in](https://github.com/PintaProject/WebPAddin/blob/master/WebPAddin/WebPExporter.cs).
