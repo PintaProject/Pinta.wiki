@@ -15,7 +15,7 @@
 * Write release notes, including a list of bug fixes, new features, and any changes to dependencies that may affect distro packages.
 * Add an entry and upload files to the [releases page](https://github.com/PintaProject/Pinta/releases), and also update the [stable PPA](https://launchpad.net/~pinta-maintainers/+archive/pinta-stable).
 * Add the new release to the add-in repository.
-* Update the [website](http://www.pinta-project.com/).
+* Update the [website](https://github.com/PintaProject/pintaproject.github.io).
 * Send an announcement to the mailing list.
 * Create a [tag](https://github.com/PintaProject/Pinta/tags) for the release. This should be done automatically when the draft release (https://github.com/PintaProject/Pinta/releases) is published.
 * Bump version numbers for the next round of development ([example](https://github.com/PintaProject/Pinta/commit/d20512fa)).
