@@ -10,8 +10,8 @@
 * Create builds for each platform:
     * Linux: `make dist` and `make dist-zip`
     * OSX & Windows: Use the installs from the [CI builds](https://github.com/PintaProject/Pinta/actions).
-    * Ubuntu: Update the [stable builds PPA](https://launchpad.net/~pinta-maintainers/+archive/pinta-stable).
-* Write release notes, including a list of bug fixes, new features, and any changes to dependencies that may affect distro packages.
+    * Ubuntu: Update the [stable builds PPA](https://github.com/PintaProject/Pinta/wiki/Ubuntu-Packaging-(stable-builds-PPA)).
+* Write release notes, including a list of bug fixes, new features, and any changes to dependencies that may affect distro packages. The `CHANGELOG.md` file provides a good starting point.
 * Add an entry and upload files to the [releases page](https://github.com/PintaProject/Pinta/releases)
 * Add the new release to the add-in repository.
 * Update the [website](https://github.com/PintaProject/pintaproject.github.io).
