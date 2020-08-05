@@ -9,7 +9,7 @@
 * Create a release branch (e.g. `release-1.4`) so that development may continue on the master branch.
 * Create builds for each platform:
     * Linux: `make dist` and `make dist-zip`
-    * OSX & Windows: Use the installs from the [CI builds](https://github.com/PintaProject/Pinta/actions).
+    * OSX & Windows: Use the installers from the [CI builds](https://github.com/PintaProject/Pinta/actions).
     * Ubuntu: Update the [stable builds PPA](https://github.com/PintaProject/Pinta/wiki/Ubuntu-Packaging-(stable-builds-PPA)).
 * Write release notes, including a list of bug fixes, new features, and any changes to dependencies that may affect distro packages. The `CHANGELOG.md` file provides a good starting point.
 * Add an entry and upload files to the [releases page](https://github.com/PintaProject/Pinta/releases)
@@ -17,4 +17,4 @@
 * Update the [website](https://github.com/PintaProject/pintaproject.github.io).
 * Send an announcement to the mailing list.
 * Create a [tag](https://github.com/PintaProject/Pinta/tags) for the release. This should be done automatically when the draft release (https://github.com/PintaProject/Pinta/releases) is published.
-* Bump version numbers for the next round of development ([example](https://github.com/PintaProject/Pinta/commit/a1573dd5)).
+* Bump version numbers for the next round of development ([example](https://github.com/PintaProject/Pinta/commit/a1573dd5)) and add a blank entry in `CHANGELOG.md`.
