@@ -6,12 +6,13 @@
   [Launchpad](https://translations.launchpad.net/pinta/trunk/+pots/po).
 * Update the list of contributors (Pinta/Dialogs/AboutDialog.cs).
 * Ensure that the copyright year in the About Dialog is up to date.
+* Write release notes, including a list of bug fixes, new features, and any changes to dependencies that may affect distro packages. The `CHANGELOG.md` file provides a good starting point.
+* Add the release notes to `xdg/pinta.appdata.xml.in` ([example](https://github.com/PintaProject/Pinta/pull/142)).
 * Create a release branch (e.g. `release-1.4`) so that development may continue on the master branch.
 * Create builds for each platform:
     * Linux: `make dist` and `make dist-zip`
     * OSX & Windows: Use the installers from the [CI builds](https://github.com/PintaProject/Pinta/actions).
     * Ubuntu: Update the [stable builds PPA](https://github.com/PintaProject/Pinta/wiki/Ubuntu-Packaging-(stable-builds-PPA)).
-* Write release notes, including a list of bug fixes, new features, and any changes to dependencies that may affect distro packages. The `CHANGELOG.md` file provides a good starting point.
 * Add an entry and upload files to the [releases page](https://github.com/PintaProject/Pinta/releases)
 * Add the new release to the add-in repository.
 * Update the [website](https://github.com/PintaProject/pintaproject.github.io).
