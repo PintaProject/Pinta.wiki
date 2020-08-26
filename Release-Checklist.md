@@ -10,7 +10,7 @@
 * Add the release notes to `xdg/pinta.appdata.xml.in` ([example](https://github.com/PintaProject/Pinta/pull/142)).
 * Create a release branch (e.g. `release-1.4`) so that development may continue on the master branch.
 * Create builds for each platform:
-    * Linux: `make dist` and `make dist-zip`
+    * Linux: `make dist` and `make dist-zip`. Also [sign the release archives](https://github.com/NicoHood/gpgit#33-create-signed-git-tag).
     * OSX & Windows: Use the installers from the [CI builds](https://github.com/PintaProject/Pinta/actions).
     * Ubuntu: Update the [stable builds PPA](https://github.com/PintaProject/Pinta/wiki/Ubuntu-Packaging-(stable-builds-PPA)).
 * Add an entry and upload files to the [releases page](https://github.com/PintaProject/Pinta/releases)
