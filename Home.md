@@ -1,11 +1,15 @@
-This wiki contains information for developers. If you're a user, please visit the [Pinta website](http://pinta-project.com/) for more information.
+This wiki contains information for developers. If you're a user, please visit the [Pinta website](https://pinta-project.com/) for more information.
 
-## Contributing
+## General Development Information
 
-TODO - Pull Requests
-TODO - Translations
+* [Translations](https://github.com/PintaProject/Pinta/wiki/Translations)
+* [Saving and Loading Settings](https://github.com/PintaProject/Pinta/wiki/Saving-and-Loading-Settings)
+* [SimpleEffectDialog Reference](https://github.com/PintaProject/Pinta/wiki/SimpleEffectDialog-Reference)
 
-## Add-in Developers
+## Project Maintainers
+* [Release Checklist](https://github.com/PintaProject/Pinta/wiki/Release-Checklist)
+
+## Add-ins
 
 ### General Information
 * [Writing an Add-in](https://github.com/PintaProject/Pinta/wiki/Getting-Started:-Writing-an-Addin)
@@ -19,12 +23,3 @@ TODO - Translations
     * [SimpleEffectDialog Reference](https://github.com/PintaProject/Pinta/wiki/SimpleEffectDialog-Reference)
 * [Writing a Custom Brush](https://github.com/PintaProject/Pinta/wiki/Writing-a-Custom-Brush)
 * [Writing a File Format Add-in](https://github.com/PintaProject/Pinta/wiki/Writing-a-File-Format-Addin)
-
-## General Development Information
-
-* [Translations](https://github.com/PintaProject/Pinta/wiki/Translations)
-* [Saving and Loading Settings](https://github.com/PintaProject/Pinta/wiki/Saving-and-Loading-Settings)
-* [SimpleEffectDialog Reference](https://github.com/PintaProject/Pinta/wiki/SimpleEffectDialog-Reference)
-
-## Project Maintainers
-See the [Release Checklist](https://github.com/PintaProject/Pinta/wiki/Release-Checklist) page.
