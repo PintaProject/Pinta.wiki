@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 This wiki contains information for developers. If you're a user, please visit the [Pinta website](https://pinta-project.com/) for more information.
 
 ## General Development Information
