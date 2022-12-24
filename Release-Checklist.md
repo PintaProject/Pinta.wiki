@@ -4,7 +4,7 @@
   release](https://launchpad.net/pinta/+milestones) have been fixed.
 * Pull in the updated translations from
   [Launchpad](https://translations.launchpad.net/pinta/trunk/+pots/po).
-* Update the list of contributors (`Pinta/Dialogs/AboutDialog.cs`). Contributors for the release are tracked in `CHANGELOG.md`.
+* Update the list of contributors (`Pinta/Actions/Help/AboutDialogAction.cs`). Contributors for the release are tracked in `CHANGELOG.md`.
 * Ensure that the copyright year in the About Dialog is up to date.
 * Write release notes, including a list of bug fixes, new features, and any changes to dependencies that may affect distro packages. The `CHANGELOG.md` file provides a good starting point.
   * Also update the [user guide](https://github.com/PintaProject/user-guide) with any relevant changes.
