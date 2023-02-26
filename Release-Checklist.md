@@ -14,6 +14,9 @@
 * Create builds for each platform:
   * Linux: run `make dist` and `make dist-zip` from a clean checkout
     * Also [sign the release archives](https://github.com/NicoHood/gpgit#33-create-signed-git-tag)
+      * `gpg --digest-algo SHA512 --armor --detach-sign pinta-2.1.1.tar.gz`
+      * `gpg --verify pinta-2.1.1.tar.gz.asc pinta-2.1.1.tar.gz`
+      * `sha512sum pinta-2.1.1.tar.gz > pinta-2.1.1.tar.gz.sha512`
     * Test building from the release tarball to ensure that all required files were included
   * OSX & Windows: Use the installers from the [CI builds](https://github.com/PintaProject/Pinta/actions).
   * Notify maintainers of the [Flatpak](https://github.com/flathub/com.github.PintaProject.Pinta) and [Snap](https://github.com/MrCarroll/pinta-snap) packages to prepare builds for the new release.
