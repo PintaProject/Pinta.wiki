@@ -1,4 +1,4 @@
-This guide assumes that you have set up a basic add-in as described in [Writing an Add-in] (https://github.com/PintaProject/Pinta/wiki/Getting-Started:-Writing-an-Addin).
+This guide assumes that you have set up a basic add-in as described in [Writing an Add-in](https://github.com/PintaProject/Pinta/wiki/Getting-Started:-Writing-an-Addin).
 
 This guide will describe how to write an effect or adjustment for Pinta. The difference between the two is somewhat arbitrary, but a general rule is that an adjustment is designed to tweak an image (like colors or constrast) while an effect provides a more dramatic change (such as blurring the image). For the rest of the guide, we'll be using the word effect, but this guide applies for adjustments as well.
 
@@ -18,7 +18,7 @@ Ensure that the add-in description file (`.addin.xml`) has the category set to *
         <Url>https://github.com/PintaProject/NightVisionEffect</Url>
     </Header>
     <Dependencies>
-        <Addin id="Pinta" version="1.5" />
+        <Addin id="Pinta" version="2.2" />
     </Dependencies>
 </Addin>
 ```
@@ -34,9 +34,7 @@ namespace NightVisionAddin
 {
     public class NightVisionEffect : BaseEffect
     {
-        public override string Name {
-            get { return AddinManager.CurrentLocalizer.GetString ("Night Vision"); }
-        }
+        public override string Name => AddinManager.CurrentLocalizer.GetString ("Night Vision");
     }
 }
 ```
@@ -45,21 +43,23 @@ namespace NightVisionAddin
 
 Our effect doesn't do anything interesting at the moment, but we'll change that soon. The main work of an effect takes place in one of the following methods:
 
-* `void Render (ImageSurface src, ImageSurface dst, Gdk.Rectangle[] rois)`
-* `void Render (ImageSurface src, ImageSurface dst, Gdk.Rectangle roi)`
-* `void Render (ColorBgra* src, ColorBgra* dst, int length)`
-* `ColorBgra Render (ColorBgra color)`
+* `void Render (ImageSurface src, ImageSurface dst, RectangleI[] rois)`
+* `void Render (ImageSurface src, ImageSurface dst, RectangleI roi)`
+* `void Render (ReadOnlySpan<ColorBgra> src, Span<ColorBgra> dst)`
+* `ColorBgra Render (in ColorBgra color)`
 
 These allow you to work at different levels depending on your needs. In order, you can work on all rectangles of interest ("roi"), individual rectangles of interest, a single line, or a single pixel. Note that you'll only want to override one of these, and you do not want to call the base method, or else it will chain down to the more granular levels.
 
 For our effect we are going to work at the pixel level, so here is the code we need:
 ``` csharp
-protected override ColorBgra Render (ColorBgra pixel)
+protected override ColorBgra Render (in ColorBgra pixel)
 {
-    pixel.G = Utility.ClampToByte(pixel.B * 0.1 + pixel.G * 0.6 + pixel.R * 0.2);
-    pixel.B = 0;
-    pixel.R = 0;
-    return pixel;
+	return new ColorBgra () {
+		G = Utility.ClampToByte ((int) ((float) pixel.B * 0.1 + (float) pixel.G * Data.Brightness + (float) pixel.R * 0.2)),
+		B = 0,
+		R = 0,
+		A = pixel.A
+	};
 }
 ```
 
@@ -91,9 +91,7 @@ namespace NightVisionAddin
 By default, Pinta will place effects under the "General" category of the Effects menu. In the case of this effect, we'd like to place it under the "Stylize" menu. This can be done by overriding the `EffectMenuCategory` property:
 
 ``` csharp
-public override string EffectMenuCategory {
-    get { return AddinManager.CurrentLocalizer.GetString ("Stylize"); }
-}
+public override string EffectMenuCategory => AddinManager.CurrentLocalizer.GetString ("Stylize");
 ```
 
 ### Testing it Out
