@@ -1,4 +1,4 @@
-This guide assumes that you have set up a basic add-in as described in [Writing an Add-in] (https://github.com/PintaProject/Pinta/wiki/Getting-Started:-Writing-an-Addin).
+This guide assumes that you have set up a basic add-in as described in [Writing an Add-in](https://github.com/PintaProject/Pinta/wiki/Getting-Started:-Writing-an-Addin).
 
 This guide will demonstrate how to write a custom brush that can be used by the Paintbrush tool. The source code for this example is available at https://github.com/PintaProject/BlockBrush, and the brush can be installed from Pinta's add-in repository.
 
@@ -41,11 +41,11 @@ namespace BlockBrush
             get { return AddinManager.CurrentLocalizer.GetString ("Block"); }
         }
 
-        protected override Gdk.Rectangle OnMouseMove (Cairo.Context g, Cairo.Color strokeColor,
-                                                      Cairo.ImageSurface surface,int x, int y,
-                                                      int lastX, int lastY)
+        protected override RectangleI OnMouseMove (Cairo.Context g, Cairo.Color strokeColor,
+                                                   Cairo.ImageSurface surface,int x, int y,
+                                                   int lastX, int lastY)
         {
-            return Gdk.Rectangle.Zero;
+            return RectangleI.Zero;
         }
     }
 }
@@ -73,7 +73,7 @@ protected override Gdk.Rectangle OnMouseMove (Cairo.Context g, Cairo.Color strok
     g.LineTo (x - width, y);
     g.LineTo (lastX - width, lastY);
 
-    var dirty = g.FixedStrokeExtents ().ToGdkRectangle ();
+    var dirty = g.StrokeExtents ().ToInt ();
     g.Fill ();
     return dirty;
 }
