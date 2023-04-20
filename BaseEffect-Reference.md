@@ -51,20 +51,16 @@ public override string EffectMenuCategory {
 
 #### AdjustmentMenuKey
 
-This specifies the keyboard shortcut for an adjustment, and is not used for effects. By default, adjustments do not receive shortcuts, but you can override this property to specify a shortcut:
+This specifies the keyboard shortcut for an adjustment, and is not used for effects. By default, adjustments do not have a shortcut, but you can override this property to specify a shortcut:
 
 ``` csharp
-public override Gdk.Key AdjustmentMenuKey {
-    get { return Gdk.Key.K; }
-}
+public override string? AdjustmentMenuKey => "K";
 ```
 
 #### AdjustmentMenuKeyModifiers
 
-This specifies the modifiers for an adjustment's keyboard shortcut, and is not used for effects. By default, the modifiers are Ctrl+Shift, but you can override this property to specify a different modifier:
+This specifies the modifiers for an adjustment's keyboard shortcut, and is not used for effects. By default, the modifiers are `<Primary>+<Shift>`, where `<Primary>` is the Cmd key on macOS and the Ctrl key on other platforms, but you can override this property to specify a different modifier:
 
 ``` csharp
-public override Gdk.ModifierType AdjustmentMenuKeyModifiers {
-    get { return Gdk.ModifierType.ControlMask; }
-}
+public override string AdjustmentMenuKeyModifiers => "<Primary>";
 ```
