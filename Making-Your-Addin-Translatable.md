@@ -47,8 +47,8 @@ public override string Name {
 When creating an effect dialog using `SimpleEffectDialog`, you must also pass `AddinManager.CurrentLocalizer` into the dialog so that it can find translations for the names of any properties of your effect:
 
 ``` csharp
-public override bool LaunchConfiguration ()
+public override void LaunchConfiguration ()
 {
-    return EffectHelper.LaunchSimpleEffectDialog (this, AddinManager.CurrentLocalizer);
+    LaunchSimpleEffectDialog (AddinManager.CurrentLocalizer);
 }
 ```
