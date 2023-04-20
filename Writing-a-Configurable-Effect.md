@@ -7,13 +7,11 @@ This guide builds on the effect written in [Writing an Effect or Adjustment](htt
 In order to make the effect configurable, there are two properties that we must override:
 
 ``` csharp
-public override bool IsConfigurable { get { return true; } }
+public override bool IsConfigurable => true;
 
-public override bool LaunchConfiguration ()
+public override void LaunchConfiguration ()
 {
-    // Return true if the user accepted the configuration.
-    // Return false if the user cancelled.
-    return true;
+    // Invoke the ConfigDialogResponse event when the user accepts or cancels the configuration.
 }
 ```
 
@@ -23,7 +21,7 @@ In the `LaunchConfiguration` method, you can do whatever is necessary for config
 
 Most effects use the same types of options, such as value ranges, checkboxes, and combo boxes. Instead of creating a new dialog from scratch for each effect, Pinta provides the `SimpleEffectDialog` that will automatically construct a dialog for you based on the options that the effect supports.
 
-For our effect, we want to provide a custom brightness that ranges from 0 to 1. To do this, we'll create a class that inherits from EffectData and contains our options. Additionally, we will provide the `MinimumValue` and `MaximumValue` attributes to indicate the possible range of values to Pinta (for a complete reference of the supported attributes and data types, see [SimpleEffectDialog Reference] (https://github.com/PintaProject/Pinta/wiki/SimpleEffectDialog-Reference)):
+For our effect, we want to provide a custom brightness that ranges from 0 to 1. To do this, we'll create a class that inherits from EffectData and contains our options. Additionally, we will provide the `MinimumValue` and `MaximumValue` attributes to indicate the possible range of values to Pinta (for a complete reference of the supported attributes and data types, see [SimpleEffectDialog Reference](https://github.com/PintaProject/Pinta/wiki/SimpleEffectDialog-Reference)):
 
 ``` csharp
 public class NightVisionData : EffectData
@@ -42,25 +40,27 @@ public NightVisionEffect ()
 }
 ```
 
-Next, we call `EffectHelper.LaunchSimpleEffectsDialog` in `LaunchConfiguration` to launch the effect dialog, and we also pass in the addin's localizer so that any strings in the dialog can be translated properly:
+Next, we call `BaseEffect.LaunchSimpleEffectsDialog` in `LaunchConfiguration` to launch the effect dialog, and we also pass in the addin's localizer so that any strings in the dialog can be translated properly:
 
 ``` csharp
-public override bool LaunchConfiguration ()
+public override void LaunchConfiguration ()
 {
-    return EffectHelper.LaunchSimpleEffectDialog (this, AddinManager.CurrentLocalizer);
+    LaunchSimpleEffectDialog (AddinManager.CurrentLocalizer);
 }
 ```
 
 Finally, we can update our rendering algorithm to use the custom settings that the user selected:
 
 ``` csharp
-protected override ColorBgra Render (ColorBgra pixel)
+protected override ColorBgra Render (in ColorBgra pixel)
 {
-    double brightness = (EffectData as NightVisionData).Brightness;
-    pixel.G = Utility.ClampToByte(pixel.B * 0.1 + pixel.G * brightness + pixel.R * 0.2);
-    pixel.B = 0;
-    pixel.R = 0;
-    return pixel;
+	var data = (NightVisionData) EffectData!;
+	return new ColorBgra () {
+		G = Utility.ClampToByte ((int) ((float) pixel.B * 0.1 + (float) pixel.G * data.Brightness + (float) pixel.R * 0.2)),
+		B = 0,
+		R = 0,
+		A = pixel.A
+	};
 }
 ```
 
