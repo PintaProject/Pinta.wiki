@@ -2,20 +2,39 @@ This guide will demonstrate how to write a basic add-in. To see a complete examp
 
 ### Create a New Project
 
-In Visual Studio or MonoDevelop, create a new .NET 4.0 Class Library project.
-![Creating a Project](images/creating_project.png)
+Create a new `.csproj` for your addin library:
+```xml
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+
+    <Version>0.1.0.0</Version>
+    <Authors>Your Name</Authors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Mono.Addins" Version="1.4.2-alpha.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Pinta\Pinta.Core\Pinta.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include=".addin.xml" />
+  </ItemGroup>
+</Project>
+```
 
 ### Reference Assemblies
 
-In order to write an add-in, you will need to reference two assemblies:
-* `Mono.Addins.dll` - this is the framework that Pinta uses to support add-ins.
-* `Pinta.Core.dll` - this provides access to Pinta's API.
+In order to write an add-in, you will need to reference two libraries:
+* `Mono.Addins` - this is the framework that Pinta uses to support add-ins.
+* `Pinta.Core` - this provides access to Pinta's API.
 
-There are several other assemblies that you may want to reference:
-* `gdk-sharp.dll`
-* `glib-sharp.dll`
-* `gtk-sharp.dll`
-* `Mono.Cairo.dll`
+In the above example, Pinta is checked out as a submodule in a sibling directory of the add-in library (`git submodule add https://github.com/PintaProject/Pinta.git`). This allows you to easily build against a specific tagged release of Pinta.
+
+You may also want to reference:
+* `GirCore.Adw-1` (`libadwaita` and `GTK` bindings, if you need to do anything UI-related)
 
 ### Implement the IExtension Interface
 
@@ -66,7 +85,7 @@ A simple add-in description looks like this:
         <Url>https://github.com/MyName/MyFirstAddin</Url>
     </Header>
     <Dependencies>
-        <Addin id="Pinta" version="1.5" />
+        <Addin id="Pinta" version="2.2" />
     </Dependencies>
 </Addin>
 ```
