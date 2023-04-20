@@ -55,7 +55,7 @@ For our effect we are going to work at the pixel level, so here is the code we n
 protected override ColorBgra Render (in ColorBgra pixel)
 {
 	return new ColorBgra () {
-		G = Utility.ClampToByte ((int) ((float) pixel.B * 0.1 + (float) pixel.G * Data.Brightness + (float) pixel.R * 0.2)),
+		G = Utility.ClampToByte ((int) ((float) pixel.B * 0.1 + (float) pixel.G * 0.6 + (float) pixel.R * 0.2)),
 		B = 0,
 		R = 0,
 		A = pixel.A
