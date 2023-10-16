@@ -48,7 +48,7 @@ public class MyEffectData : EffectData
 
 ### Angle Picker
 
-For properties with a type of `DegreesAngle`, an angle picker will be created.
+For properties of type `DegreesAngle`, an angle picker will be created.
 
 ``` csharp
 public class MyEffectData : EffectData
