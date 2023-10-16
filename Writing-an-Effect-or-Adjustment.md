@@ -43,7 +43,7 @@ namespace NightVisionAddin
 
 Our effect doesn't do anything interesting at the moment, but we'll change that soon. The main work of an effect takes place in one of the following methods:
 
-* `void Render (ImageSurface src, ImageSurface dst, RectangleI[] rois)`
+* `void Render (ImageSurface src, ImageSurface dst, ReadOnlySpan<RectangleI> rois)`
 * `void Render (ImageSurface src, ImageSurface dst, RectangleI roi)`
 * `void Render (ReadOnlySpan<ColorBgra> src, Span<ColorBgra> dst)`
 * `ColorBgra Render (in ColorBgra color)`
