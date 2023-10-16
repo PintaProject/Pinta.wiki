@@ -48,7 +48,7 @@ public class MyEffectData : EffectData
 
 ### Angle Picker
 
-If a `double` property is named `"Angle"` or `"Rotation"`, an angle picker will be created instead of a slider.
+For properties with a type of `DegreesAngle`, an angle picker will be created.
 
 ``` csharp
 public class MyEffectData : EffectData
