@@ -53,8 +53,8 @@ For properties with a type of `DegreesAngle`, an angle picker will be created.
 ``` csharp
 public class MyEffectData : EffectData
 {
-    public double Angle;
-    public double Rotation;
+    public DegreesAngle Angle;
+    public DegreesAngle Rotation;
 };
 ```
 
