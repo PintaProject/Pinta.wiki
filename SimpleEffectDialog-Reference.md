@@ -35,12 +35,12 @@ public class MyEffectData : EffectData
 
 ### Random Seed
 
-If an `int` property is named `"Seed"`, it will create a "Reseed" button instead of a slider. Use this if your effect requires a random value.
+If a property is of type `RandomSeed`, it will create a "Reseed" button instead of a slider. Use the `Value` property of `RandomSeed` if your effect requires a random value.
 
 ``` csharp
 public class MyEffectData : EffectData
 {
-    public int Seed;
+    public RandomSeed Seed;
 };
 ```
 
