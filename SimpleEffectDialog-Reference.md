@@ -87,12 +87,12 @@ public class MyEffectData : EffectData
 ![Point Picker Widget](images/point_picker.png)
 
 ### Offset Picker
-For `Cairo.PointD` properties, a widget will be created that allows the user to specify an offset from the center of the canvas. The coordinates will be normalized, so that `(-1, -1)` is the top left corner and `(1, 1)` is the bottom right corner.
+For `CenterOffset<double>` properties, a widget will be created that allows the user to specify an offset from the center of the canvas. The coordinates will be normalized, so that `(-1, -1)` is the top left corner and `(1, 1)` is the bottom right corner.
 
 ``` csharp
 public class MyEffectData : EffectData
 {
-    public Cairo.PointD Offset;
+    public CenterOffset<double> Offset;
 };
 ```
 
