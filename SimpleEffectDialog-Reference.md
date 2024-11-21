@@ -75,19 +75,19 @@ public class MyEffectData : EffectData
 
 ### Point Picker
 
-For `Gdk.Point` properties, a widget will be created that allows the user to specify the coordinates of a point on the canvas.
+For `Pinta.Core.PointI` properties, a widget will be created that allows the user to specify the coordinates of a point on the canvas.
 
 ``` csharp
 public class MyEffectData : EffectData
 {
-    public Gdk.Point Point;
+    public PointI Point;
 };
 ```
 
 ![Point Picker Widget](images/point_picker.png)
 
 ### Offset Picker
-For `CenterOffset<double>` properties, a widget will be created that allows the user to specify an offset from the center of the canvas. The coordinates will be normalized, so that `(-1, -1)` is the top left corner and `(1, 1)` is the bottom right corner.
+For `Pinta.Core.CenterOffset<double>` properties, a widget will be created that allows the user to specify an offset from the center of the canvas. The coordinates will be normalized, so that `(-1, -1)` is the top left corner and `(1, 1)` is the bottom right corner.
 
 ``` csharp
 public class MyEffectData : EffectData
