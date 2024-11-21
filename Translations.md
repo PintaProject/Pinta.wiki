@@ -2,7 +2,7 @@ Pinta is available in around 60 languages, so it's important that user-visible s
 
 ### Obtaining a Translated String
 
-To obtain a translation of a string, call `Translations.GetString` (e.g. `Translations.GetString ("My String")`). It is important that this is also done for format strings (e.g. `Catalog.GetString ("My name is {0}", "Bob")`) since grammar rules can be different in other languages.
+To obtain a translation of a string, call `Translations.GetString` (e.g. `Translations.GetString ("My String")`). It is important that this is also done for format strings (e.g. `Translations.GetString ("My name is {0}", "Bob")`) since grammar rules can be different in other languages.
 Note that string interpolation is not supported, so format strings must be used instead!
 
 If you need to provide some additional information to translators about the meaning of the string or the context where it is used, add a comment in the preceding line that begins with `Translators: `. This will be auto-detected (see below) and made available to translators.
