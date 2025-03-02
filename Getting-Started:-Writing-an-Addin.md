@@ -6,11 +6,14 @@ Create a new `.csproj` for your addin library:
 ```xml
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net7.0</TargetFramework>
+    <TargetFramework>net8.0</TargetFramework>
     <Nullable>enable</Nullable>
 
     <Version>0.1.0.0</Version>
     <Authors>Your Name</Authors>
+
+    <!-- Don't auto-include resource files since we embed translations in the addin manifest -->
+    <EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
   </PropertyGroup>
 
   <ItemGroup>
@@ -85,7 +88,7 @@ A simple add-in description looks like this:
         <Url>https://github.com/MyName/MyFirstAddin</Url>
     </Header>
     <Dependencies>
-        <Addin id="Pinta" version="2.2" />
+        <Addin id="Pinta" version="3.0" />
     </Dependencies>
 </Addin>
 ```
