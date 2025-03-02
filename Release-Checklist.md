@@ -3,8 +3,7 @@
 * Ensure that all bugs targeted for the [next
   release](https://github.com/PintaProject/Pinta/milestones) have been fixed.
 * Ensure that [add-ins](https://github.com/PintaProject/Pinta-Community-Addins) have been rebuilt against the latest version
-* Pull in the updated translations from
-  [Launchpad](https://translations.launchpad.net/pinta/trunk/+pots/po).
+* Ensure that translations are up to date. This should already be the case since Weblate submits PRs automatically for translation changes.
 * Update the list of contributors (`Pinta/Actions/Help/AboutDialogAction.cs`). Contributors for the release are tracked in `CHANGELOG.md`.
 * Ensure that the copyright year in the About Dialog is up to date.
 * Write release notes, including a list of bug fixes, new features, and any changes to dependencies that may affect distro packages. The `CHANGELOG.md` file provides a good starting point.
