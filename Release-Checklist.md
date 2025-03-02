@@ -1,7 +1,7 @@
 # Release Checklist
 
 * Ensure that all bugs targeted for the [next
-  release](https://launchpad.net/pinta/+milestones) have been fixed.
+  release](https://github.com/PintaProject/Pinta/milestones) have been fixed.
 * Ensure that [add-ins](https://github.com/PintaProject/Pinta-Community-Addins) have been rebuilt against the latest version
 * Pull in the updated translations from
   [Launchpad](https://translations.launchpad.net/pinta/trunk/+pots/po).
