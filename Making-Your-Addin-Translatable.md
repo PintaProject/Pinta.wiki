@@ -4,18 +4,13 @@ This guide builds on the effect written in [Writing an Effect or Adjustment](htt
 
 ### Configuring Translations
 
-In your add-in's `.addin.xml` file, you can specify the [localizer that should be used](https://github.com/mono/mono-addins/wiki/Localization-of-Add-ins). Using string resources is the recommended method, since there is no additional work required when packaging the add-in (the satellite assemblies are automatically included).
-``` xml
-<Addin ...>
-    <Localizer type="StringResource" />
-</Addin>
-```
-
 Create a resource file `Resources/Language.resx` which contains the untranslated strings. Files such as `Resources/Language.fr.resx` will contain the translated strings for each language, which have been provided by translators. See the [Night Vision Add-in](https://github.com/PintaProject/NightVisionEffect/tree/master/NightVisionAddin/Resources) for an example.
 
 You can use a service such as [Weblate](https://weblate.org/) to provide a convenient interface for translators to edit the strings. Add-ins can also be added to Pinta's main Weblate instance - please create a ticket at https://github.com/PintaProject/Pinta-Community-Addins if you wish to have this set up.
 
-Elements in the [add-in header](https://github.com/mono/mono-addins/wiki/The-add-in-header), such as the name and description, can only be translated by embedding the translated strings in `.addin.xml`. Pinta provides a tool to merge translations from resource files into `.addin.xml` at build time, to allow the translations to still be included in the resource files for easy integration with Weblate. See the [Night Vision Add-in's build script](https://github.com/PintaProject/NightVisionEffect/blob/master/.github/workflows/build.yml) for an example of doing this. 
+Elements in the [add-in header](https://github.com/mono/mono-addins/wiki/The-add-in-header), such as the name and description, can only be translated by embedding the translated strings in `.addin.xml`. Other translatable strings can also be embedded in the add-in manifest using the [StringTable localizer](https://github.com/mono/mono-addins/wiki/Localization-of-Add-ins), which makes add-in distribution simpler since no additional files are deployed. Pinta provides a tool to merge translations from resource files into `.addin.xml` at build time, to allow the translations to still be included in the resource files for easy integration with Weblate. See the [Night Vision Add-in's build script](https://github.com/PintaProject/NightVisionEffect/blob/master/.github/workflows/build.yml) for an example of doing this.
+
+Note the `.csproj` file should also include `<EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>` to avoid automatically building satellite assemblies for the translation resources.
 
 ### Using Translations
 
