@@ -10,6 +10,7 @@
   * Also update the [user guide](https://github.com/PintaProject/user-guide) with any relevant changes.
 * Add the release notes to `xdg/pinta.appdata.xml.in` ([example](https://github.com/PintaProject/Pinta/pull/142)).
 * Create a release branch (e.g. `release-1.4`) so that development may continue on the master branch.
+  * Also [enabled signed installers|https://github.com/PintaProject/Pinta/commit/18fd2773ad82a23aacb96e0e9f8d62c964999136] for the release branch to catch signing issues before a tag is created
 * When ready, create a [signed tag](https://github.com/PintaProject/Pinta/tags) for the release, e.g. `git tag -s 2.0`.
 * Create builds for each platform:
   * Linux: run `make dist` and `make dist-zip` from a clean checkout
